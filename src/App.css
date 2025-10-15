@@ -40,3 +40,17 @@
 .read-the-docs {
   color: #888;
 }
+
+.ftco-animate.ftco-animated {
+  /* Let the animate.css keyframes control transforms for smooth animation.
+     Avoid forcing transform: none which cancels animated transforms and
+     causes a jumpy/non-smooth effect. */
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Hint to the browser which properties will change so it can optimize
+   rendering (useful on some devices to enable GPU compositing). */
+.ftco-animate {
+  will-change: transform, opacity;
+}
